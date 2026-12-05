@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Data (büyük dosyalar)
+data/raw/
+data/processed/*.csv
+
+# Eğitilmiş modeller (opsiyonel - GitHub'a yükleme)
+models/saved/*.joblib
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Geçici dosyalar
+*.tmp
+*.log
+assets/*.png
+
+# Streamlit
+.streamlit/
+
+# Test çıktıları
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Büyük veri/önbellek dosyaları
+data/extra/
+data/processed/*.npz
+data/processed/ssl_cache/

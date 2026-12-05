@@ -1,0 +1,49 @@
+{
+  "dataset_label": "ASVspoof 2019 LA + FLEURS-TR + Neural TTS (+telefon/mp3/Opus augmentasyon)",
+  "dataset_csv": "C:\\Users\\Asus\\Desktop\\Yeni klasör\\voice_detector\\data\\processed\\features_combined_train.csv",
+  "n_samples": 12435,
+  "n_natural": 6277,
+  "n_ai": 6158,
+  "n_features": 289,
+  "cv_f1_mean": 0.7248469345438725,
+  "cv_f1_std": 0.15839241735610474,
+  "best_model": "WavLM + LogReg",
+  "class_names": {
+    "0": "Doğal Ses",
+    "1": "Yapay Ses"
+  },
+  "comparison": {
+    "Random Forest": {
+      "accuracy": 0.9640752175133315,
+      "precision": 0.9835136527563112,
+      "recall": 0.9521197007481297,
+      "f1_score": 0.9675620881905728,
+      "roc_auc": 0.9933262159108007,
+      "eer": 0.03004603382429678
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.9682851529609879,
+      "precision": 0.9772956609485368,
+      "recall": 0.9660847880299251,
+      "f1_score": 0.9716578881364435,
+      "roc_auc": 0.9959910877491766,
+      "eer": 0.032576613664811
+    },
+    "MLP Neural Net": {
+      "accuracy": 0.9744597249508841,
+      "precision": 0.9828456104944501,
+      "recall": 0.971571072319202,
+      "f1_score": 0.9771758214196138,
+      "roc_auc": 0.9961903649092928,
+      "eer": 0.0271945297219083
+    },
+    "WavLM + LogReg": {
+      "accuracy": 0.9813953488372092,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.9735449735449735,
+      "roc_auc": 0.9983428571428572,
+      "eer": 0.018571428571428572
+    }
+  }
+}
